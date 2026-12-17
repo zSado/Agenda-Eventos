@@ -2,6 +2,4 @@
 
 **Herramienta usada:** Claude (Anthropic).
 
-Use Ia dentro de los serializers para apoyarme al momento de escribir el codigo ya
-que hubo momentos q no me funcionaba y no sabia como resolverlo como por ejemplo en las verificaciones
-y en el create para poder sifrar las contraseñas
+Usé IA como apoyo en serializers.py, principalmente en las validaciones y en el create para cifrar las contraseñas. También me apoyé en ella en api.py, para las vistas y ViewSets, como los filtros de eventos, la asignación del organizador y el bloqueo al eliminar categorías con eventos asociados. La usé cuando el código no me funcionaba o no sabía cómo resolverlo, y luego probé los resultados.
