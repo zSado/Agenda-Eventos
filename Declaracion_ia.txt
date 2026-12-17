@@ -1,0 +1,7 @@
+# Declaración de uso de IA
+
+**Herramienta usada:** Claude (Anthropic).
+
+Use Ia dentro de los serializers para apoyarme al momento de escribir el codigo ya
+que hubo momentos q no me funcionaba y no sabia como resolverlo como por ejemplo en las verificaciones
+y en el create para poder sifrar las contraseñas
